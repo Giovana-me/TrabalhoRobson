@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema MVC com Login</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-container">
+    <h2>Login</h2>
+    <input id="user" placeholder="Usuário">
+    <input id="pass" type="password" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+    <p id="login-msg" style="color:red"></p>
+</div>
+
+<!-- APLICAÇÃO -->
+<div id="app" style="display:none;">
+    
+    <h2>Cadastrar Item</h2>
+    <input id="name" placeholder="Nome">
+    <input id="description" placeholder="Descrição">
+    <button onclick="createItem()">Salvar</button>
+
+    <h2>Lista de Itens</h2>
+    <ul id="item-list"></ul>
+
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
+
+
